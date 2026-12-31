@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img" aria-label="A market stall with pre-owned goods">
+<rect width="480" height="400" rx="24" fill="#e3efe9"/>
+<path d="M50 120 L80 55 H400 L430 120Z" fill="#0f5c4d"/>
+<g fill="#f2a900"><path d="M50 120h54a27 27 0 01-54 0zM158 120h54a27 27 0 01-54 0zM266 120h54a27 27 0 01-54 0zM374 120h56a28 28 0 01-56 0z"/></g>
+<g fill="#0f5c4d"><path d="M104 120h54a27 27 0 01-54 0zM212 120h54a27 27 0 01-54 0zM320 120h54a27 27 0 01-54 0z"/><rect x="68" y="140" width="10" height="200"/><rect x="402" y="140" width="10" height="200"/></g>
+<rect x="55" y="285" width="370" height="20" rx="4" fill="#12262b"/>
+<!-- radio -->
+<rect x="95" y="222" width="90" height="63" rx="8" fill="#c8553d"/><circle cx="120" cy="254" r="17" fill="#12262b"/><path d="M145 240h28M145 254h28M145 268h28M110 222l40-32" stroke="#12262b" stroke-width="4"/>
+<!-- books -->
+<rect x="208" y="265" width="80" height="20" fill="#0f5c4d"/><rect x="214" y="245" width="70" height="20" fill="#f2a900"/><rect x="204" y="225" width="76" height="20" fill="#3d6fa5"/>
+<!-- lamp -->
+<path d="M335 285h50M360 285v-60" stroke="#12262b" stroke-width="7"/><path d="M325 230l18-48h34l18 48z" fill="#f2a900"/>
+<!-- price tag -->
+<path d="M240 160l22-20h56v40h-56z" fill="#fff" stroke="#12262b" stroke-width="3"/><circle cx="259" cy="160" r="4" fill="#12262b"/><text x="292" y="167" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#12262b">৳</text>
+<path d="M40 340h400" stroke="#0f5c4d" stroke-width="6" stroke-linecap="round"/>
+</svg>

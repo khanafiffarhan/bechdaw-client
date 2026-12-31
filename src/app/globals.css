@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@plugin "daisyui" { themes: false; }
+@plugin "daisyui/theme" {
+  name: "bazaar"; default: true; color-scheme: light;
+  --color-base-100: #ffffff; --color-base-200: #f2f6f4; --color-base-300: #dbe6e1; --color-base-content: #12262b;
+  --color-primary: #0f5c4d; --color-primary-content: #ffffff;
+  --color-secondary: #f2a900; --color-secondary-content: #12262b;
+  --color-accent: #c8553d; --color-accent-content: #ffffff;
+  --color-neutral: #12262b; --color-neutral-content: #eef5f2;
+  --color-info: #1d5f99; --color-success: #1c7a4a; --color-warning: #f2a900; --color-error: #b3261e;
+  --color-info-content: #fff; --color-success-content: #fff; --color-warning-content: #12262b; --color-error-content: #fff;
+  --radius-box: 0.875rem; --radius-field: 0.5rem; --radius-selector: 0.5rem;
+}
+html { scroll-behavior: smooth; }
+body { font-family: 'Figtree', system-ui, sans-serif; }
+h1, h2, h3, .brand { font-family: 'Bricolage Grotesque', 'Figtree', sans-serif; letter-spacing: -0.01em; }
+.wrap { width: min(1200px, 100% - 2rem); margin-inline: auto; }
+/* signature element: a hang-tag price */
+.tag { display: inline-flex; align-items: center; background: var(--color-secondary); color: var(--color-secondary-content); font-weight: 700; padding: 0.2rem 0.75rem 0.2rem 1.5rem; position: relative; clip-path: polygon(14px 0, 100% 0, 100% 100%, 14px 100%, 0 50%); }
+.tag::before { content: ""; position: absolute; left: 9px; width: 6px; height: 6px; border-radius: 9px; background: #fff; }
+@media print { .no-print { display: none !important; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
